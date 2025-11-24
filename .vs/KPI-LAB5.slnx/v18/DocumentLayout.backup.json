@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programs\\Labs\\KPI-LAB5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CF290F4-E2C5-C894-B0EB-956A5A0C6E1C}|KPI-LAB5\\KPI-LAB5.csproj|d:\\programs\\labs\\kpi-lab5\\kpi-lab5\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CF290F4-E2C5-C894-B0EB-956A5A0C6E1C}|KPI-LAB5\\KPI-LAB5.csproj|solutionrelative:kpi-lab5\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 331,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\KPI-LAB5\\KPI-LAB5\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "KPI-LAB5\\UnitTest1.cs",
+              "ToolTip": "D:\\Programs\\Labs\\KPI-LAB5\\KPI-LAB5\\UnitTest1.cs*",
+              "RelativeToolTip": "KPI-LAB5\\UnitTest1.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:18:00.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
